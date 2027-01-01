@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1f1a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Tiny Snake Adventure</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="stat"><small>Score</small><b id="score">0</b></div>
+      <h1>Tiny Snake<span>Adventure</span></h1>
+      <div class="stat"><small>Best</small><b id="best">0</b></div>
+    </header>
+
+    <div class="toolbar">
+      <button id="musicBtn" class="chip" aria-pressed="true">🎵 Music</button>
+      <button id="sfxBtn" class="chip" aria-pressed="true">🔊 Sound</button>
+      <button id="restartBtn" class="chip">↻ Restart</button>
+    </div>
+
+    <section class="stage" id="stage">
+      <div class="board" id="board">
+        <canvas id="game" aria-label="Snake game board"></canvas>
+        <div class="overlay" id="overlay">
+          <h2 id="title">Ready?</h2>
+          <p id="message">Swipe the board or use the buttons to steer.</p>
+          <div class="modes" id="modes" role="group" aria-label="Speed">
+            <button data-mode="chill">🐢 Chill</button>
+            <button data-mode="classic">🐍 Classic</button>
+            <button data-mode="turbo">⚡ Turbo</button>
+          </div>
+          <button id="playBtn" class="play">▶ Play</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="deck">
+      <div class="dpad" id="dpad" aria-label="Direction pad">
+        <button data-dir="up" aria-label="Up"><i></i></button>
+        <button data-dir="left" aria-label="Left"><i></i></button>
+        <span class="hub"></span>
+        <button data-dir="right" aria-label="Right"><i></i></button>
+        <button data-dir="down" aria-label="Down"><i></i></button>
+      </div>
+      <button id="pauseBtn" class="round" aria-label="Pause">❚❚</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
